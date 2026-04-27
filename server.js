@@ -15,6 +15,4 @@ app.use("/api/auth",authRouter)
 
 const PORT = process.env.PORT || 8000;
 
-app.listen(PORT,()=>{
-    console.log("Server is runing on ",PORT);
-})
+export default app;
